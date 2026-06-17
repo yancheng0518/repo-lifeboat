@@ -32,7 +32,7 @@ export function scanRepo(rootDir) {
   const tags = listTags(path.join(gitDir, "refs", "tags"));
   const signals = SIGNALS.map((signal) => ({
     ...signal,
-    present: existsAny(rootDir, signal.patterns)
+    present: signal.key === "release" ? tags.length > 0 : existsAny(rootDir, signal.patterns)
   }));
 
   const findings = [];
