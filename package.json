@@ -1,0 +1,21 @@
+{
+  "name": "repo-lifeboat",
+  "version": "1.0.0",
+  "description": "Generate a repository resilience and continuity checklist from a local git repo.",
+  "type": "module",
+  "bin": {
+    "repo-lifeboat": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node ./src/cli.js --help"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "resilience",
+    "backup",
+    "repository"
+  ],
+  "license": "MIT"
+}
